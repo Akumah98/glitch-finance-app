@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "expo-module-scripts/tsconfig.base": ["./node_modules/expo-modules-scripts/tsconfig.base.json"],
+      "@/*": ["./*"],
+      "@/lib/*": ["./lib/*"],
+      "@/components/*": ["./components/*"],
+      "@/screens/*": ["./app/*"]
+    },
+    "typeRoots": ["./node_modules/@types", "./lib/types"]
+  },
+  "exclude": ["node_modules"]
+}
